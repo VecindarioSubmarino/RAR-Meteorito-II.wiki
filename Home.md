@@ -14,4 +14,4 @@ El proyecto RAR Meteorito-II es un proyecto Open Source y Open Hardware que tien
 
 * Ligero.
 
-* Con capacidad de almacenar y transmitir los datos recopilados a la estación base en tiempo real.
+* Con capacidad para almacenar y transmitir los datos recopilados a la estación base en tiempo real.
