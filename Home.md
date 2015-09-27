@@ -2,7 +2,7 @@
 ***
 
 
-El sistema RAR Meteorito-II, es un proyecto que tiene por objetivo desarrollar un dispositivo radiosonda fabricada mayoritariamente en Venezuela, de bajo costo, recuperable, reutilizable y autónoma, bajo la filosofía Open Source y Open Hardware.
+El sistema RAR Meteorito-II, es un proyecto que tiene por objetivo desarrollar un dispositivo radiosonda fabricada mayoritariamente en Venezuela, de bajo costo, recuperable, reutilizable y autónomo, bajo la filosofía Open Source y Open Hardware.
 
 En el año 2011, la Asociación Civil La Nueva Vecindad a través del Proyecto Educativo "Vecindario Submarino", y el Servicio de Meteorología de la Aviación Militar Bolivariana de Venezuela (AMB) lanzaron en conjunto el globo meteorológico denominado "Meteorito-I", construido por estudiantes de secundaria, y que sirvió para conmemorar el LXIV del mencionado servicio meteorológico.
 
