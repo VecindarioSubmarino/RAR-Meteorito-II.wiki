@@ -2,7 +2,13 @@
 ***
 
 
-El sistema RAR Meteorito-II, es un proyecto que tiene por objetivo desarrollar una plataforma radiosonda fabricada mayoritariamente en Venezuela bajo la filosofía Open Source y Open Hardware. que tiene por  a partir de la experiencia obtenida con el Servicio de Meteorología de la Aviación Militar Bolivariana de Venezuela (AMB), que se desarrollo bajo el concepto de la Cápsula Meteorológica METEORITO-I, lanzada en el año 2011. Se propone la creación de un proyecto más ambicioso que genere a dicha institución las ventajas de sustituir importaciones y de ser soberanos en la propuesta y concreción de soluciones a las necesidades del componente. La propuesta consiste de una radiosonda con la capacidad de ser recuperable y reutilizable, que realice las mismas funciones de una radiosonda comercial y pueda incluso incrementarlas. A continuación se enuncias los requerimientos de diseño de la radiosonda.
+El sistema RAR METEORITO-II, es un proyecto que tiene por objetivo desarrollar un dispositivo radiosonda fabricada mayoritariamente en Venezuela, de bajo costo, recuperable, reutilizable y autónoma, bajo la filosofía Open Source y Open Hardware.
+
+En el año 2011, la Asociación Civil La Nueva Vecindad a través del Proyecto Educativo "Vecindario Submarino", y el Servicio de Meteorología de la Aviación Militar Bolivariana de Venezuela (AMB) lanzaron en conjunto el globo meteorológico denominado METEORITO-I, construido por estudiantes de secundaria, y que sirvió para conmemorar el LXIV del mencionado servicio meteorológico.
+
+De esa experiencia, el "Vecindario Submarino" se propone desarrollar una línea de trabajo que permita diseñar, construir y probar una radiosonda de alto desempeño, capaz de sustituir las opciones comerciales disponibles fuera del país. Este dispositivo "nacional" permitiría a la Aviación Militar, sustituir importaciones y generar soluciones adaptadas a las necesidades del componente.
+
+A continuación se enuncian los requerimientos de diseño de la radiosonda.
 
 **Requerimientos**
 
