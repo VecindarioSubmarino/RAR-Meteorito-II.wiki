@@ -4,14 +4,14 @@ El sistema RAR Meteorito-II, es un proyecto Open Source y Open Hardware que tien
 
 **Requerimientos**
 
-* Adquisición de datos meteorológicos confiables y precisos.
+* Adquisición de datos meteorológicos confiables y precisos (temperatura, humedad relativa, presión barométrica, altitud, radiación UV, posición geográfica, polución, dirección y velocidad del viento, etc.).
 
 * Recuperable y reutilizable. Porcentaje de recuperación igual o mayor al 90%.
 
-* Bajo costo.
+* Bajo costo. 100$ máximo.
 
 * Sencillo de implementar y usar.
 
-* Ligero.
+* Ligero. 500gr de peso máximo.
 
 * Con capacidad para almacenar y transmitir los datos recopilados a la estación base en tiempo real.
