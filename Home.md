@@ -4,9 +4,9 @@ El proyecto RAR Meteorito-II es un proyecto Open Source y Open Hardware que tien
 
 **Requerimientos**
 
-* Toma de datos meteorológicos confiables y precisos.
+* Adquisición de datos meteorológicos confiables y precisos.
 
-* Recuperable y reutilizable. Garantizar un porcentaje de recuperación igual o mayor al 90%.
+* Recuperable y reutilizable. Debe garantizar un porcentaje de recuperación igual o mayor al 90%.
 
 * Bajo costo.
 
@@ -14,4 +14,4 @@ El proyecto RAR Meteorito-II es un proyecto Open Source y Open Hardware que tien
 
 * Ligero.
 
-* Con capacidad de transmitir la información recopilada a la estación base en tiempo real.
+* Con capacidad de almacenar y transmitir los datos recopilados a la estación base en tiempo real.
