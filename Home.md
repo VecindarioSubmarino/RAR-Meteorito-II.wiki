@@ -5,7 +5,7 @@ El proyecto RAR Meteorito-II es un proyecto Open Source y Open Hardware que tien
 **Requerimientos**
 Se definieron seis puntos básicos, definimos como requerimientos para la radiosonda, estos son:
 
-* Toma de datos meteorológicos. Estos serán definidos por personal competente en la materia y por las referencias bibliográficas.
+* Toma de datos meteorológicos confiables y precisos. Estos serán definidos por personal competente en la materia y por las referencias bibliográficas.
 * Recuperable. Garantizar un porcentaje de recuperación igual o mayor al 90%.
 * Económico. Sustituir la adquisición de productos comerciales adquiridos con divisas, por opciones nacionales que disminuyan de manera significativa los costos.
 * Sencillo de implementar y usar. El operario podrá poner a punto el sistema de radiosonda y usarlo con poco entrenamiento.
