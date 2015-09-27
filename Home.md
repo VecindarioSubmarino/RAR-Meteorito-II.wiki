@@ -6,7 +6,7 @@ El proyecto RAR Meteorito-II es un proyecto Open Source y Open Hardware que tien
 
 * Adquisición de datos meteorológicos confiables y precisos.
 
-* Recuperable y reutilizable. Debe garantizar un porcentaje de recuperación igual o mayor al 90%.
+* Recuperable y reutilizable. Porcentaje de recuperación igual o mayor al 90%.
 
 * Bajo costo.
 
